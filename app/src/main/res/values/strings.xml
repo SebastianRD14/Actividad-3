@@ -1,4 +1,6 @@
 <resources>
     <string name="app_name">Actividad 3</string>
     <string name="texto_boton1">CAMBIAR</string>
+    <string name="textView4">No aprietes el botón cambiar</string>
+    <string name="image_desc">Image</string>
 </resources>
